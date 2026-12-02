@@ -4,17 +4,7 @@ Detailed task responsibilities are tracked in [WORKALERT_RACI_Matrix.xlsx](./WOR
 
 ## Staffing Plan
 
-| Role | Description | Assigned To |
-| :--- | :--- | :--- |
-| **Project Manager** | Accountable for overall project planning, backend/API oversight, final documentation, and final presentation. | Saujan Neupane |
-| **Systems / Requirements Analyst** | Leads project planning, owns nearby-job search requirements/workflow, and co-leads documentation and presentation. | Sahani Sukhal |
-| **Backend & Filtering Lead** | Accountable for nearby location/job filtering feature and responsible for backend API, database integration, and testing. | Sachin Thakur |
-| **Database & Infrastructure Analyst** | Accountable for database design/integration and responsible for backend APIs, location filtering, and deployment. | Samir Dhakal |
-| **UI/UX Designer & QA Lead** | Accountable for testing/bug fixing and responsible for user interface, front-end design, and project documentation. | Mahmud |
-| **Deployment & Operations Lead** | Accountable for deployment/configuration and responsible for testing/bug fixing and final demonstration. | Bunyod |
 
-* **Reporting Structure:** All project team members report task progress to Saujan Neupane (Project Manager) during weekly check-ins.
-* **Special Incentives:** Upon timely completion of all SDLC deliverables and final presentation, the team will celebrate with a group dinner.
 
 ## Project Charter
 
