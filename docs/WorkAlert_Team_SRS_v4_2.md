@@ -270,6 +270,95 @@ erDiagram
   }
 ```
 
+
+### Figure 6. Use case diagram
+The diagram summarises the main actions available to guests, authenticated users, employers, and administrators. A single authenticated account may perform both seeker and employer activities.
+
+```mermaid
+flowchart LR
+  Guest([Guest]) --> UC1((Register / Sign in))
+  User([Authenticated user]) --> UC2((Manage profile))
+  User --> UC3((Search and filter jobs))
+  User --> UC4((Apply for a job))
+  User --> UC5((Track applications))
+  User --> UC6((Send messages))
+  Employer([Employer activity]) --> UC7((Post and manage jobs))
+  Employer --> UC8((Review applicants))
+  Admin([Administrator]) --> UC9((Manage users and jobs))
+  Admin --> UC10((Review reports and support))
+  Admin --> UC11((Manage announcements and settings))
+  User --> UC12((Receive notifications))
+```
+
+### Figure 7. Conceptual class diagram
+This conceptual class view is based on the entities and relationships identified in the SQL setup scripts. It is a domain model, not a claim that the application uses object-oriented database classes.
+
+```mermaid
+classDiagram
+  class AuthUser {
+    +UUID id
+    +email
+  }
+  class Profile {
+    +UUID id
+    +name
+    +phone
+    +location
+    +resumeUrl
+  }
+  class Job {
+    +UUID id
+    +title
+    +company
+    +status
+    +payMin
+    +payMax
+  }
+  class Application {
+    +UUID id
+    +status
+    +coverLetter
+    +createdAt
+  }
+  class Conversation {
+    +UUID id
+    +applicationId
+  }
+  class Message {
+    +UUID id
+    +content
+    +readAt
+  }
+  class Notification {
+    +UUID id
+    +type
+    +isRead
+  }
+  AuthUser "1" --> "0..1" Profile : owns
+  AuthUser "1" --> "0..*" Job : posts
+  AuthUser "1" --> "0..*" Application : submits
+  Job "1" --> "0..*" Application : receives
+  Application "1" --> "0..1" Conversation : may open
+  Conversation "1" --> "0..*" Message : contains
+  AuthUser "1" --> "0..*" Notification : receives
+```
+
+### Figure 8. Job posting sequence
+This sequence shows the expected employer workflow at a high level. The exact live result must be confirmed using an employer account.
+
+```mermaid
+sequenceDiagram
+  actor Employer
+  participant UI as WorkAlert Web App
+  participant DB as Supabase PostgreSQL
+  Employer->>UI: Open job creation form
+  Employer->>UI: Enter vacancy details
+  UI->>UI: Validate required fields
+  UI->>DB: Insert job record
+  DB-->>UI: Return saved job
+  UI-->>Employer: Show new vacancy in My Jobs
+```
+
 ## 7. Interface modules
 
 The reviewed feature documentation identifies these main interface areas:
@@ -312,9 +401,25 @@ The following checks are required before the team marks the related requirement 
 - Realtime and performance targets have not been measured in this document.
 - Storage and RLS policies need live verification.
 - Jitsi and exchange-rate services are external dependencies.
-- The team assignment list is a planning allocation and is not proof of each member's completed contribution.
+- Work allocation should be agreed by all six members; this document does not claim that a proposed allocation proves individual contribution.
 
-## 10. References and project source
+
+## 10. Group B responsibility approach
+
+All six members are part of the WorkAlert project team. The team has not confirmed individual ownership for every workstream, so this SRS records shared responsibility rather than presenting unconfirmed assignments as completed contributions.
+
+| Workstream | Team responsibility |
+|---|---|
+| Requirements and analysis | Shared by all six Group B members |
+| System design and diagrams | Shared by all six Group B members |
+| Interface and application development | Shared by all six Group B members |
+| Database and security review | Shared by all six Group B members |
+| Testing and evidence collection | Shared by all six Group B members |
+| Report preparation and presentation | Shared by all six Group B members |
+
+Saujan Neupane is the team leader and coordinates integration of the group's work. The team should agree and record detailed task owners before using an individual RACI as contribution evidence.
+
+## 11. References and project source
 
 1. WorkAlert application source repository: https://github.com/gudusahani786/work-alert-app
 2. WorkAlert documentation repository: https://github.com/Sauzan113/WorkAlert-Final
