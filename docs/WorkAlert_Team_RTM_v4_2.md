@@ -59,12 +59,12 @@ At this revision, implementation-related rows remain **Source evidence identifie
 |---|---|---|---|---|---|
 | TC-01 | Authentication | Register, sign in, sign out, and test password recovery using enabled methods. | Valid users can access their account; invalid attempts are rejected. | Dated screenshots or test log | Not yet recorded |
 | TC-02 | Guest and protected access | Open job and application routes while signed out, then sign in and retry. | Guest access is restricted; authenticated access follows role and policy rules. | Screenshots and route/policy result | Not yet recorded |
-| TC-03 | Job search and filters | Search by title/company/location and apply location/category/type filters. | Results match the selected search and filters. | Search/filter screenshots | Not yet recorded |
+| TC-03 | Job search and filters | Search by title/company/location and apply location/category/type filters. | Results match the selected search and filters. | UI-02, UI-07: listing, controls and one search-term result are visible; controlled filter correctness not established. | Partial evidence — interface observed; behaviour not fully verified |
 | TC-04 | Profile and uploads | Update profile; upload allowed and disallowed image/PDF files. | Valid data/files are saved; invalid type/size is rejected. | Profile screenshot and upload results | Not yet recorded |
-| TC-05 | Job management | Create, edit, close, and reopen a vacancy; attempt access from another account. | Owner can manage their vacancy; unauthorised changes are denied. | Two-account test record | Not yet recorded |
-| TC-06 | Application submission | Apply to an open job; retry duplicate, own-job, and closed-job cases. | Only a valid first application is accepted. | Application results | Not yet recorded |
-| TC-07 | Applicant review | Employer moves an application through review and decision statuses. | Applicant sees the updated status. | Employer and applicant screenshots | Not yet recorded |
-| TC-08 | Approval and messaging | Approve an application; open chat as both participants; retry as an unrelated user. | Participants can chat after approval; unrelated users are denied. | Two-account screenshots/log | Not yet recorded |
+| TC-05 | Job management | Create, edit, close, and reopen a vacancy; attempt access from another account. | Owner can manage their vacancy; unauthorised changes are denied. | UI-13 to UI-18: job visible in My Jobs; edit confirmation and persisted details; close and reopen confirmations/statuses. Cross-account access not tested. | Partial — edit, close and reopen demonstrated; full ownership test pending |
+| TC-06 | Application submission | Apply to an open job; retry duplicate, own-job, and closed-job cases. | Only a valid first application is accepted. | UI-09 and UI-19: application list shows three Submitted records; Restaurant job details shows Applied · Status: Submitted. Duplicate/own-job/closed-job cases not tested. | Partial — submitted state observed; validation cases pending |
+| TC-07 | Applicant review | Employer moves an application through review and decision statuses. | Applicant sees the updated status. | No employer applicant-review or status-change evidence supplied. | Not tested |
+| TC-08 | Approval and messaging | Approve an application; open chat as both participants; retry as an unrelated user. | Participants can chat after approval; unrelated users are denied. | UI-12 shows Messages empty state; no approved conversation or message exchange demonstrated. | Not tested |
 | TC-09 | Notifications | Trigger new job, application, status, report, and support events. | Intended recipients receive the relevant in-app notification. | Notification screenshots | Not yet recorded |
 | TC-10 | Administrator permissions | Test admin tools with admin and non-admin accounts. | Admin actions work only for authorised administrators. | Role-based test record | Not yet recorded |
 | TC-11 | Language and responsive UI | Switch languages and inspect key pages at desktop/mobile widths. | Text changes to selected language and layout remains usable. | Screenshots for each viewport | Not yet recorded |
@@ -97,7 +97,7 @@ R = Responsible; A = Accountable. This proposed matrix gives all six members sha
 - Source inspection does not prove production configuration or passing acceptance tests.
 
 ## 6. Evidence completion checklist
-- [ ] Add screenshots for the actual running application.
+- [x] Initial screenshots for homepage, jobs/search, job details, profile, employer dashboard, applications, messages, and job-management actions have been reviewed in the conversation.\n- [ ] Commit the actual screenshot image files to the evidence folder and link them from the report.
 - [ ] Record the test date, tester, account role, environment, expected result, and actual result.
 - [ ] Attach evidence for RLS and administrator access checks.
 - [ ] Measure realtime delay before claiming a performance target.
