@@ -154,7 +154,7 @@ The reviewed SQL setup and administration scripts define **nine application-owne
 8. `support_tickets`
 9. `app_settings`
 
-Supabase also manages `auth.users) in its authentication schema. It is not counted as one of the nine application-owned public tables.
+Supabase also manages `auth.users` in its authentication schema. It is not counted as one of the nine application-owned public tables.
 
 ### 5.2 Main relationships
 - A profile is associated with a Supabase authentication user.
@@ -187,7 +187,7 @@ flowchart LR
   WA <--> SB[Supabase Auth, PostgreSQL, RLS, Realtime, Storage]
   WA <--> J[Jitsi Meet]
   WA <--> FX[Exchange-rate Service]
-  WA --> V[Vercel Hosting]
+  V[Vercel Hosting] --> WA
 ```
 
 ### Figure 2. High-level application architecture
@@ -195,7 +195,8 @@ Next.js serves the web application and its application logic. Supabase provides 
 
 ```mermaid
 flowchart TB
-  B[Desktop or Mobile Browser] --> N[Next.js App Router / React UI]
+  B[Desktop or Mobile Browser] --> HOST[Vercel Hosting]
+  HOST --> N[Next.js App Router / React UI]
   N --> S[Supabase Client and Server Helpers]
   S --> AU[Supabase Auth]
   S --> DB[(PostgreSQL)]
@@ -203,7 +204,7 @@ flowchart TB
   S --> RT[Supabase Realtime]
   S --> ST[Supabase Storage]
   N --> EX[External Jitsi and Exchange-rate Services]
-  N --> HOST[Vercel Deployment]
+  HOST --> N
 ```
 
 ### Figure 3. Application and approval sequence
