@@ -13,11 +13,11 @@
 | Team member | Student ID | Planned area of responsibility |
 |---|---|---|
 | Saujan Neupane | 2401418 | Project coordination, applications, applicant review, documentation |
-| Samir Dhakal | To be completed | Authentication, unified accounts, database security |
-| Sukhal Sahani | To be completed | Requirements, UX/UI, profile, localization |
-| Sachin Thakur | To be completed | Job search, filtering, job posting, currency display |
-| Bunyod | To be completed | Administration, moderation, support, SQL-related tasks |
-| Mahmud | To be completed | Messaging, Jitsi links, notifications, QA support |
+| Samir Dhakal |  | Authentication, unified accounts, database security |
+| Sukhal Sahani |  | Requirements, UX/UI, profile, localization |
+| Sachin Thakur |  | Job search, filtering, job posting, currency display |
+| Bunyod |  | Administration, moderation, support, SQL-related tasks |
+| Mahmud |  | Messaging, Jitsi links, notifications, QA support |
 
 > The responsibility column is a planned task allocation. It must not be treated as proof of individual contribution or completed work without supporting records.
 
