@@ -1,6 +1,6 @@
 # Staffing Plan & Project Charter – WorkAlert
 
-Detailed task responsibilities are tracked in [WORKALERT_RACI_Matrix.xlsx](./WORKALERT_RACI_Matrix.xlsx).
+Detailed task responsibilities are tracked in [WorkAlert RACI Matrix.pdf](./WorkAlert RACI Matrix.pdf).
 
 ## Staffing Plan
 
