@@ -74,19 +74,19 @@ At this revision, implementation-related rows remain **Source evidence identifie
 
 The six members share responsibility for the project workstreams. Detailed individual task ownership has not yet been confirmed by the team, so this matrix does not assign unapproved roles.
 
-| Workstream | Responsibility |
-|---|---|
-| Project coordination and report integration | All six members contribute; Saujan Neupane coordinates as team leader |
-| Requirements and interface planning | Shared Group B responsibility |
-| Authentication and account security | Shared Group B responsibility |
-| Job search, job details and posting | Shared Group B responsibility |
-| Profile and language resources | Shared Group B responsibility |
-| Applications and applicant review | Shared Group B responsibility |
-| Messaging, calls and notifications | Shared Group B responsibility |
-| Administration, reports and support | Shared Group B responsibility |
-| Test coordination and evidence collection | Shared Group B responsibility |
+| Workstream | Saujan | Samir | Sukhal | Sachin | Bunyod | Mahmud |
+|---|---|---|---|---|---|---|
+| Project coordination and report integration | A/R | R | R | R | R | R |
+| Requirements and interface planning | A/R | R | R | R | R | R |
+| Authentication and account security | A/R | R | R | R | R | R |
+| Job search, job details and posting | A/R | R | R | R | R | R |
+| Profile and language resources | A/R | R | R | R | R | R |
+| Applications and applicant review | A/R | R | R | R | R | R |
+| Messaging, calls and notifications | A/R | R | R | R | R | R |
+| Administration, reports and support | A/R | R | R | R | R | R |
+| Test coordination and evidence collection | A/R | R | R | R | R | R |
 
-The team should agree on individual owners and update this section after discussion. This shared allocation is not evidence of individual contribution.
+R = Responsible; A = Accountable. This proposed matrix gives all six members shared responsibility for each workstream and identifies Saujan Neupane as coordinator/accountable for integration. The team should confirm it together. It is a plan, not proof of completed individual contributions.
 
 ## 5. Source review notes
 - The reviewed application package identifies Next.js, React, and TypeScript. A separate Express.js backend was not confirmed by the inspected package configuration.
