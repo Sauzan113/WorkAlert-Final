@@ -28,7 +28,7 @@
 | Item | Description |
 |---|---|
 | Document | Final Project Report |
-| Version | Draft 1.0 |
+| Version | Draft 1.1 |
 | Prepared by | Group B – WorkAlert Project Team |
 | Date | December 2026 |
 | Documentation repository | https://github.com/Sauzan113/WorkAlert-Final |
