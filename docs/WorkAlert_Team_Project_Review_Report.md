@@ -34,8 +34,8 @@ The reviewed source identifies Next.js, React, TypeScript, Tailwind CSS, Supabas
 | Database count | The reviewed SQL scripts define nine application-owned public tables. | List all nine; identify Supabase auth.users separately. Do not describe the system as having eleven application tables. |
 | Database relationships | Applications connect jobs and applicants; conversations connect to approved applications; messages belong to conversations. | Keep the data model aligned with the SQL relationships. |
 | Calls | The feature notes describe Jitsi links in chat. | Describe this as external call integration, not native WorkAlert calling infrastructure. |
-| Verification | Source files and SQL scripts can be inspected, but production workflows and performance have not been independently tested in this review. | Use “Implemented in repository; live verification evidence pending” until evidence is attached. |
-| Team responsibilities | The RTM contains planned module allocations. | Do not treat assignments as proof of each member's contribution. |
+| Verification | Source files and SQL scripts can be inspected, but production workflows and performance have not been independently tested in this review. | Use “Source evidence identified; live verification pending” until evidence is attached. |
+| Team responsibilities | The team has requested equal participation and has not confirmed separate module owners. | Use a shared-responsibility RACI as a proposal; do not treat it as proof of individual contribution. |
 
 ## 5. Technology and data baseline
 
@@ -97,11 +97,11 @@ For each test, record the date, tester, environment, account role, expected resu
 
 ## 8. Current documentation baseline
 The following Markdown documents are maintained in the documentation repository:
-- `docs/WorkAlert_Team_SRS_v4_2.md` — revised requirements specification.
-- `docs/WorkAlert_Team_RTM_v4_2.md` — revised requirements traceability matrix and planned team allocation.
+- `docs/WorkAlert_Team_SRS_v4_2.md` — revised requirements specification with eight source-controlled diagrams, including a use case, conceptual class model, and three sequence diagrams.
+- `docs/WorkAlert_Team_RTM_v4_2.md` — revised requirements traceability matrix, test register, and proposed equal-participation RACI.
 - `docs/WorkAlert_Team_Project_Review_Report.md` — this review report.
 
-The version number in the filenames is retained to avoid breaking existing links. The document headings and revision notes identify the updated audit revision.
+The version number in the filenames is retained to avoid breaking existing links. The document headings identify the updated audit revision (Version 4.3). The Markdown diagrams are editable source; a separate Word export is not yet included in this repository.
 
 ## 9. Items the team must still provide
 - Actual screenshots of the running application.
@@ -110,6 +110,8 @@ The version number in the filenames is retained to avoid breaking existing links
 - Any missing student IDs.
 - Meeting notes or contribution evidence if the report needs to describe individual work completed.
 - Instructor feedback and any final changes requested.
+- Team confirmation of the proposed equal-participation RACI.
+- Source-repository branding cleanup: the feature notes still contain a developer-brand label. The linked GitHub integration returned HTTP 403 when attempting to create a branch in the application repository, so that repository has not been changed.
 
 ## 10. Conclusion
 The reviewed repositories provide a clear basis for describing WorkAlert's main application structure and intended workflows. The documentation must remain honest about what was confirmed from source and what still needs live testing. The SRS and RTM should be treated as a corrected project baseline, not as evidence that every production requirement has already passed acceptance testing.
