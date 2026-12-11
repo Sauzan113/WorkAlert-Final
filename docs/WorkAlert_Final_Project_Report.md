@@ -28,7 +28,7 @@
 | Item | Description |
 |---|---|
 | Document | Final Project Report |
-| Version | Draft 1.1 |
+| Version | Draft 1.2 |
 | Prepared by | Group B – WorkAlert Project Team |
 | Date | December 2026 |
 | Documentation repository | https://github.com/Sauzan113/WorkAlert-Final |
@@ -566,18 +566,18 @@ The team has supplied screenshots captured from the deployed WorkAlert website d
 | UI-07 | Jobs page with a search term and one displayed result | Search input and result display are visible; full filter correctness still needs a controlled test. |
 | UI-08 | Edit Job form | Existing job details and editable fields are loaded into the form. |
 | UI-09 | My Applications page showing three applications with Submitted status | Application list and displayed statuses are visible. |
-| UI-10 | Second employer dashboard empty state | Employer dashboard empty state captured again. |
+| UI-10 | Logged-in homepage and welcome section | Signed-in landing page is displayed. |
 | UI-11 | Second profile screenshot | Profile fields are visible; avoid exposing personal email in the final report. |
 | UI-12 | Messages page with no conversations | Messaging page empty state; no message exchange is demonstrated. |
 | UI-13 | My Jobs page showing the cleANING job as Open | Employer's posted-job list, job location/type, open status, and management controls are visible. |
 | UI-14 | Edit form for the cleANING job | Existing job data is loaded for editing. |
-| UI-15 | Green “Job updated” confirmation | The application displayed a successful job-update confirmation after Save Changes was used. |
+| UI-15 | Green “Job updated” confirmation shared during the review | The user shared a screenshot showing the confirmation in chat, but a separate image file was not present in the two screenshot ZIP archives or the image files available for the evidence index. UI-16 shows the edited job details afterwards. |
 | UI-16 | My Jobs page after the edit | Updated job details are visible in the list, supporting persistence of the edited values. |
 | UI-17 | My Jobs page after closing the job | Green “Job closed” confirmation and Closed status are visible. |
 | UI-18 | My Jobs page after reopening the job | Green “Job reopened” confirmation and Open status are visible. |
 | UI-19 | Restaurant job details with “Applied · Status: Submitted” | A submitted application is visible on the job details page. This is a different job from the cleANING employer-management example; do not treat them as the same test record. |
 
-**Evidence handling:** the screenshots have been provided in this conversation but have not yet been committed as image files in the documentation repository. Before final submission, insert the actual image files at the relevant figure locations or include them in a clearly named evidence folder. Mask personal email addresses and other private information. Keep captions factual and do not label an interface-only screenshot as proof of a completed transaction unless a confirmation or persisted result is visible.
+**Evidence handling:** an evidence index has been added at [docs/evidence/README.md](evidence/README.md). It maps the original filenames to the figure references and records duplicate captures. The PNG files themselves have not yet been committed to the documentation repository. Before final submission, upload the original image files into `docs/evidence/` and embed them at the relevant figure locations. UI-15 is described from the screenshot shared in chat, but its separate image file was not present in the available ZIP archives. Mask personal email addresses and other private information. Keep captions factual and do not label an interface-only screenshot as proof of a completed transaction unless a confirmation or persisted result is visible.
 
 # 8. Implementation Overview
 
