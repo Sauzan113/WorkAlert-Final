@@ -553,24 +553,31 @@ The reviewed feature documentation identifies the following application areas:
 
 ## 7.2 Screenshot Evidence
 
-Insert screenshots captured from the actual running application. Each screenshot should have a figure number, descriptive caption, and a short explanation. Do not present a designed mockup or generated image as proof that a production feature works.
+The team has supplied screenshots captured from the deployed WorkAlert website during the review session. The evidence below records what is visible in those screenshots. Screenshots are evidence of the displayed interface and visible confirmation messages; they do not by themselves prove unshown backend rules, access-control behaviour, or workflows.
 
-| Figure placeholder | Screenshot to insert | What it should demonstrate |
+| Figure | Screenshot evidence received | What it demonstrates / limitation |
 |---|---|---|
-| UI-01 | Sign-in / registration page | Account entry and available sign-in methods. |
-| UI-02 | Authenticated job listing | Job feed, search field, and filters. |
-| UI-03 | Job details page | Vacancy information and pay display. |
-| UI-04 | User profile | Profile details and resume area. |
-| UI-05 | Employer job dashboard | Employer's own job postings and management actions. |
-| UI-06 | Job creation/edit form | Vacancy input fields and validation. |
-| UI-07 | Applications page | Applicant's submitted applications and statuses. |
-| UI-08 | Employer applicant review | Applicant list and status controls. |
-| UI-09 | Messaging page | Conversation and message interface. |
-| UI-10 | Notifications page | In-app notifications. |
-| UI-11 | Administrator dashboard | Administrative tools and summary. |
-| UI-12 | Mobile/responsive view | Layout at a mobile viewport. |
+| UI-01 | Public homepage | Public landing page is displayed. |
+| UI-02 | Authenticated jobs listing with search and filters | Job listing interface and available search/filter controls. |
+| UI-03 | Job details page | Vacancy details and job information are displayed. |
+| UI-04 | User profile page | Profile interface is displayed. Personal details should be masked before submission. |
+| UI-05 | Employer dashboard showing zero jobs | Employer dashboard empty state. |
+| UI-06 | Logged-out homepage with account-entry options | Login and registration entry points are visible; successful authentication is not proven by this image. |
+| UI-07 | Jobs page with a search term and one displayed result | Search input and result display are visible; full filter correctness still needs a controlled test. |
+| UI-08 | Edit Job form | Existing job details and editable fields are loaded into the form. |
+| UI-09 | My Applications page showing three applications with Submitted status | Application list and displayed statuses are visible. |
+| UI-10 | Second employer dashboard empty state | Employer dashboard empty state captured again. |
+| UI-11 | Second profile screenshot | Profile fields are visible; avoid exposing personal email in the final report. |
+| UI-12 | Messages page with no conversations | Messaging page empty state; no message exchange is demonstrated. |
+| UI-13 | My Jobs page showing the cleANING job as Open | Employer's posted-job list, job location/type, open status, and management controls are visible. |
+| UI-14 | Edit form for the cleANING job | Existing job data is loaded for editing. |
+| UI-15 | Green “Job updated” confirmation | The application displayed a successful job-update confirmation after Save Changes was used. |
+| UI-16 | My Jobs page after the edit | Updated job details are visible in the list, supporting persistence of the edited values. |
+| UI-17 | My Jobs page after closing the job | Green “Job closed” confirmation and Closed status are visible. |
+| UI-18 | My Jobs page after reopening the job | Green “Job reopened” confirmation and Open status are visible. |
+| UI-19 | Restaurant job details with “Applied · Status: Submitted” | A submitted application is visible on the job details page. This is a different job from the cleANING employer-management example; do not treat them as the same test record. |
 
-**Evidence status:** actual application screenshots have not yet been attached to this report. Replace this table with the numbered screenshots and explanations before final submission.
+**Evidence handling:** the screenshots have been provided in this conversation but have not yet been committed as image files in the documentation repository. Before final submission, insert the actual image files at the relevant figure locations or include them in a clearly named evidence folder. Mask personal email addresses and other private information. Keep captions factual and do not label an interface-only screenshot as proof of a completed transaction unless a confirmation or persisted result is visible.
 
 # 8. Implementation Overview
 
@@ -635,9 +642,26 @@ Testing should be carried out using separate accounts representing the relevant 
 
 ## 9.3 Current Testing Status
 
-At the time of this report revision, the reviewed evidence includes source files and SQL scripts. The test cases above are a test plan and have not been recorded as passing production tests in the supplied RTM. Therefore, this report does not claim that all test cases passed.
+The following results are based on the screenshots and visible confirmation messages supplied during the review session. They are limited to the actions actually shown. Tests that require a different account, a backend policy check, or a workflow not visible in the screenshots remain unverified.
 
-Add the actual test results and screenshots to the RTM after the team runs the tests. Do not change a test to “Passed” without a reproducible result or attached evidence.
+| Test area | Observed evidence | Current assessment |
+|---|---|---|
+| Sign-in / registration | Account-entry screen is visible. | Interface observed; successful sign-in and registration not verified by the supplied screenshots. |
+| Job listing and search | Jobs listing, search/filter controls, and a search-term result are visible. | Interface observed; search/filter correctness needs a controlled comparison of expected and actual results. |
+| Profile | Profile page is visible. | Interface observed; saving profile changes and resume upload not tested in this evidence set. |
+| Employer job list | cleANING job is visible in My Jobs with Open status. | Observed. |
+| Edit job | Edit form loaded; a “Job updated” confirmation appeared; updated details were subsequently visible in My Jobs. | Passed for the demonstrated job-edit flow. |
+| Close job | “Job closed” confirmation appeared and the job was displayed as Closed. | Passed for the demonstrated close action. |
+| Reopen job | “Job reopened” confirmation appeared and the job was displayed as Open. | Passed for the demonstrated reopen action. |
+| Application list | My Applications showed three applications with Submitted status. | Interface and displayed records observed; employer review/status transition not tested. |
+| Application submission | Restaurant job details displayed “Applied · Status: Submitted”. | Submitted state observed; duplicate/own-job/closed-job rejection rules not tested. |
+| Messaging | Messages page showed no conversations. | Not tested; no message exchange was demonstrated. |
+| Applicant approval/rejection | No screenshot of employer status review was supplied. | Not tested. |
+| Notifications, administration, uploads, responsive layout, currency and RLS | No direct test evidence in this screenshot set. | Not tested in this evidence set. |
+
+The Edit, Close, and Reopen results apply to the cleANING job shown in the employer dashboard. The submitted application screenshot refers to a separate Restaurant job. These records must not be combined into one end-to-end application test.
+
+Update the separate RTM with these evidence-based statuses. Keep all other test cases as Not Tested or Verification Pending until the team performs them. Do not claim that all test cases passed.
 
 ## 9.4 Evaluation
 
@@ -749,19 +773,20 @@ Possible future improvements include:
 
 ## Appendix B — Evidence to Add Before Final Submission
 
-- [ ] Actual sign-in/registration screenshot.
-- [ ] Actual authenticated job-list screenshot.
-- [ ] Job search and filter screenshot.
-- [ ] Job details screenshot.
-- [ ] Profile and resume screenshot using test data.
-- [ ] Employer job dashboard screenshot.
-- [ ] Job creation/edit screenshot.
-- [ ] Application submission and status screenshots.
-- [ ] Employer applicant review screenshot.
+- [x] Public homepage and account-entry screenshots received.
+- [x] Authenticated job-list and search/filter interface screenshots received.
+- [x] Job details screenshot received.
+- [x] Profile screenshot received; personal information must be masked.
+- [x] Employer dashboard and My Jobs screenshots received.
+- [x] Job edit form and successful update confirmation received.
+- [x] Job close and reopen confirmation screenshots received.
+- [x] My Applications screenshot received, showing three Submitted records.
+- [ ] Employer applicant-review/status-change screenshot.
 - [ ] Approved-application messaging screenshot.
 - [ ] Notifications screenshot.
 - [ ] Administrator dashboard screenshot.
 - [ ] Mobile/responsive screenshot.
+- [ ] Resume upload and profile-save test evidence.
 - [ ] Deployment screenshot and date checked.
 - [ ] Test records for TC-01 to TC-12.
 - [ ] Live Supabase RLS and Storage verification evidence.
