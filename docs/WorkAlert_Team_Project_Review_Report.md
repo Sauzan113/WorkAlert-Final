@@ -111,7 +111,7 @@ The version number in the filenames is retained to avoid breaking existing links
 - Meeting notes or contribution evidence if the report needs to describe individual work completed.
 - Instructor feedback and any final changes requested.
 - Team confirmation of the proposed equal-participation RACI.
-- Source-repository branding cleanup: the feature notes still contain a developer-brand label. The linked GitHub integration returned HTTP 403 when attempting to create a branch in the application repository, so that repository has not been changed.
+- Application-repository branding cleanup: the user-owned fork now has a separate cleanup branch and open pull request: https://github.com/Sauzan113/work-alert-app/pull/1. The fork changes remove the old developer label from the feature notes, replace the default site display name with “WorkAlert Team”, and update the SQL script to replace the old default value when rerun. This pull request is not merged, the original team repository remains unchanged, and the SQL update has not been run against the live Supabase project.
 
 ## 10. Conclusion
 The reviewed repositories provide a clear basis for describing WorkAlert's main application structure and intended workflows. The documentation must remain honest about what was confirmed from source and what still needs live testing. The SRS and RTM should be treated as a corrected project baseline, not as evidence that every production requirement has already passed acceptance testing.
