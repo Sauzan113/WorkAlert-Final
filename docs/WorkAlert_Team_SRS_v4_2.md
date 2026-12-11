@@ -408,16 +408,16 @@ The following checks are required before the team marks the related requirement 
 
 All six members are part of the WorkAlert project team. The team has not confirmed individual ownership for every workstream, so this SRS records shared responsibility rather than presenting unconfirmed assignments as completed contributions.
 
-| Workstream | Team responsibility |
-|---|---|
-| Requirements and analysis | Shared by all six Group B members |
-| System design and diagrams | Shared by all six Group B members |
-| Interface and application development | Shared by all six Group B members |
-| Database and security review | Shared by all six Group B members |
-| Testing and evidence collection | Shared by all six Group B members |
-| Report preparation and presentation | Shared by all six Group B members |
+| Workstream | Saujan | Samir | Sukhal | Sachin | Bunyod | Mahmud |
+|---|---|---|---|---|---|---|
+| Requirements and analysis | A/R | R | R | R | R | R |
+| System design and diagrams | A/R | R | R | R | R | R |
+| Interface and application development | A/R | R | R | R | R | R |
+| Database and security review | A/R | R | R | R | R | R |
+| Testing and evidence collection | A/R | R | R | R | R | R |
+| Report preparation and presentation | A/R | R | R | R | R | R |
 
-Saujan Neupane is the team leader and coordinates integration of the group's work. The team should agree and record detailed task owners before using an individual RACI as contribution evidence.
+R = Responsible; A = Accountable. This is a proposed equal-participation RACI: all six members share responsibility for each workstream, while Saujan Neupane coordinates and is accountable for integration as team leader. The team should confirm this arrangement together. It is a planning matrix, not evidence that the listed work has already been completed.
 
 ## 11. References and project source
 
