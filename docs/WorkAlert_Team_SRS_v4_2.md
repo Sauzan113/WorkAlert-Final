@@ -13,11 +13,11 @@
 | No. | Student name | Student ID |
 |---:|---|---|
 | 1 | Saujan Neupane | 2401418 |
-| 2 | Samir Dhakal | To be completed |
-| 3 | Sukhal Sahani | To be completed |
-| 4 | Sachin Thakur | To be completed |
-| 5 | Bunyod | To be completed |
-| 6 | Mahmud | To be completed |
+| 2 | Samir Dhakal |  |
+| 3 | Sukhal Sahani |  |
+| 4 | Sachin Thakur |  |
+| 5 | Bunyod |  |
+| 6 | Mahmud |  |
 
 > This specification is based on inspection of the application source repository and the supplied project documents. It describes the intended and repository-documented system. A feature is not considered production-tested merely because related source code or SQL is present.
 
